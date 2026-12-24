@@ -1,14 +1,12 @@
 body{
     margin: 0;
     padding: 0;
-    min-height: 100vh;
 }
 .container{
     display:grid;
     grid-template-columns: 1fr 800px 2fr;
-    grid-template-rows: 1fr 1fr 1fr 1fr;
-    height: 100vh;
-    position: relative;
+    grid-template-rows: 150px 1fr 450px;
+    
 }
 .header{
     grid-column: 2 / 4;
@@ -24,10 +22,14 @@ body{
     flex-direction: column;
     background-color: rgb(25, 234, 230);
     color:white;
+    position:sticky;
+    top: 0;
+    height: 100vh;
 }
 .projects{
     grid-column: 2 / 3;
-    grid-row: 2 / 5;
+    grid-row: 2 / 4;
+    padding-left: 15px;
 }
 .announcements{
     grid-row: 2 / 3;
@@ -38,7 +40,11 @@ body{
     
 }
 .trending{
-    grid-row: 3 / 5;
+    grid-row: 3 / 4;
+    display:flex;
+    justify-content:flex-start;
+    align-items: center;
+    flex-direction: column;
 }
 svg{
     width: 30px;
@@ -88,7 +94,7 @@ h1{
 }
 .card-container{
     display:grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 15px;
 }
 .card{
@@ -107,4 +113,12 @@ h1{
     height: 1px;
     width: 345px;
     margin-top: 10px;
+}
+.trending-card{
+    width: 350px;
+    border: solid 1px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
 }
